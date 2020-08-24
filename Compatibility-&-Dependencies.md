@@ -1,6 +1,6 @@
 ## Python Versions
 
-XSStrike is fully compatible with python versions >= 3.4
+XSScope is fully compatible with python versions >= 3.4
 
 ## Operating Systems
 

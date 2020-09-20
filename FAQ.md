@@ -1,9 +1,3 @@
-### What is xsscope.html and how to use it?
-After running ```server.py``` , you can safely send ```xsscope.html``` to anyone you want to keylogg or hijack the camera. XSScope can play 2 roles, a payload generator for Bug Hunting (performing XSS into vulnerable websites) or sending malicious HTML file to a victim.
-
-### How to use XSScope to hijack other's camera and keyboard?
-After running ```server.py```, send ```xsscope.html``` to the victim and wait for it to be opened.
-
 ### How can XSScope be used in Bug Hunting?
 Simply copy and paste the generated XSS payloads into the vulnerable website. It couldn't be much easier. XSScope aims for all kinds of XSS (DOM, Stored, Reflected and Blind XSS).
 

@@ -1,6 +1,6 @@
 ## Python Versions
 
-XSScope is fully compatible with python versions >= 3.4
+XSScope is fully compatible with python versions >= 3.x
 
 ## Operating Systems
 
@@ -15,6 +15,6 @@ pyperclip
 requests
 ```
 
-    **Note:** Use pip3 instead of pip to install dependencies.
+    NOTE: Use pip3 instead of pip to install dependencies.
 
 Rest of the python libraries used by XSScope are standard libraries which come preinstalled with a python interpreter.

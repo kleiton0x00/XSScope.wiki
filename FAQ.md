@@ -2,7 +2,4 @@
 Simply copy and paste the generated XSS payloads into the vulnerable website. It couldn't be much easier. XSScope aims for all kinds of XSS (DOM, Stored, Reflected and Blind XSS).
 
 ### How good is the sustainability?
-While sending the HTML payload to the victim, remember to keep ```server.py``` running, otherwise the IP and Port (used for Portforwading) will be generated with a new one. If you want to rerun the script, be aware that you will lose the connections you currently/might have.
-
-### Can I customize the JS code in xsscode.js to create an external Phishing Website?
-Yes, by simply copy-paste ```xsscope.js``` in the Phishing Page HTML source code that you want to build. However I am working to add this feature into the software.
+While sending the HTML payload to the victim, remember to keep ```xsscope.py``` running, otherwise the IP and Port (used for Portforwading) will be generated with a new one. If you want to rerun the script, be aware that you will lose the connections you currently/might have.

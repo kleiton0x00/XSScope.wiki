@@ -11,7 +11,7 @@
 - Copy the payloads and use them in websites and hopefully get a XSS.
 - (Optional) If you want to save all payloads as an intruder file, click Main -> Save as intruder
 
-## Usage 3 - Attack end-users
+## Usage 3 - Attack end-users from a vulnerable Website
 - Run xsscope.py by executing:  
 ```python3 xsscope.py```
 - Go to "Add HTML code"

@@ -19,3 +19,15 @@
 - Click "Apply Code" when you finish.
 - Go to XSS Payloads (inside "Add HTML code" window)
 - Try 1 of our 10 payloads, or make your own, and paste it on the website.
+
+## Usage 4 - Execute Remote Javascript Code into the victim's browser  
+- Run xsscope.py by executing:  
+```python3 xsscope.py```
+- Go to Reverse Shell
+- On the terminal, copy the generated Payload and use it as a XSS payload
+- If payload successfully triggers, a new session will open.
+### Command examples:
+```alert(1)```  
+```prompt('js code execution by xsscope')```  
+```open('https://website.com')```  
+- and so on... you can use any javascript code you want to be executed

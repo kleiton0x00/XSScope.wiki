@@ -9,3 +9,6 @@
 
 ## Defacing the Website using HTML Injection
 ![XSScope_generating_amazon_phishing_website](https://i.imgur.com/hYcLCWS.gif)
+
+## Executing Arbitrary Javascript Codes into victim's browser
+![XSScope_remote_command_execution](https://i.imgur.com/5uiDZxt.gif)

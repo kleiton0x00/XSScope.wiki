@@ -7,6 +7,7 @@ XSScope is an advanced XSS payload generator platform for Client-Side attacks an
 ## Features  
 - Generates a Port Forwarding TCP and a Local PHP Server as well
 - Automatic payload generator for Bug Hunting (Blind, Stored, Reflected & DOM XSS)  
+- Remote Javascript Code Execution on the victim's browser  
 
 #### Spying Features  
 - Camera Hijacking
@@ -49,6 +50,9 @@ Note: Zipfile library is not required if you are using Linux/MacOS.
 **NOTE**: Before running script, make sure to put your [Ngrok Authtoken](https://ngrok.com/) into _/xsscope-master/ngrok_authtoken.txt_  
 First install [Ngrok](https://ngrok.com/) and get the AuthToken. Then execute this command to setup Ngrok:  
 ```./ngrok authtoken paste_auth_token_here```  
+
+If you want to use Reverse Shell module, please paste the URL domain generated in terminal (example: server-4c98fe66.localhost.run) into ```/config/tcpserver_domain.txt```  
+
 You are good to go, now run the software by executing:  
 ```python3 xsscope.py```  
 
@@ -56,6 +60,9 @@ For more detailed usage please refer the [Wiki](https://github.com/kleiton0x00/X
 
 ## FAQ
 Please refer the [Wiki](https://github.com/kleiton0x00/XSScope/wiki/FAQ) for more advanced tips.
+
+## Demo
+For Demo go to [Wiki/Demo](https://github.com/kleiton0x00/XSScope/wiki/Demo)  
 
 ## Gallery
 #### XSScope IN ACTION
@@ -67,6 +74,10 @@ Please refer the [Wiki](https://github.com/kleiton0x00/XSScope/wiki/FAQ) for mor
 ![XSScope_in_action3](https://i.imgur.com/c7DESrZ.png)  
 ##### Generating Advanced Phishing HTML Website using XSS vulnerability
 ![XSScope_in_action4](https://i.imgur.com/8CfVyFP.png)
+
+## Legal disclaimer:
+
+Usage of XSScope for attacking targets without prior mutual consent is illegal. It's the end user's responsibility to obey all applicable local, state and federal laws. Developers assume no liability and are not responsible for any misuse or damage caused by this program. Only use for educational purposes.
 
 ## Contribution, Credits & License
 

@@ -30,4 +30,6 @@
 ```alert(1)```  
 ```prompt('js code execution by xsscope')```  
 ```open('https://website.com')```  
+```document.querySelector('.title').textContent = 'Injected by XSScope'```  //This changes the title of the website  
+```document.getElementsByTagName("img")[0].src = "https://website.com/image.png";```  //This changes an image in the website  
 - and so on... you can use any javascript code you want to be executed

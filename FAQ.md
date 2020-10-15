@@ -5,4 +5,4 @@ Simply copy and paste the generated XSS payloads into the vulnerable website. It
 While sending the HTML payload to the victim, remember to keep ```xsscope.py``` running, otherwise the IP and Port (used for Portforwading) will be generated with a new one. If you want to rerun the script, be aware that you will lose the connections you currently/might have.
 
 ### Remote shell isn't working 
-The SSH Service that XSScope uses, dynamically changes. Because of this reason, you have to manually change the URL Domain in /config/tcpserver_domain.txt with the new domain (please refer to [Wiki](https://github.com/kleiton0x00/XSScope/wiki/Installation#where-to-get-the-url-domain) to find the new URL domain), or you can rerun ```./setup.sh```
+The SSH Service that XSScope uses, dynamically changes. Because of this reason, you have to manually change the URL Domain in **/config/tcpserver_domain.txt** with the new domain (please refer to [Wiki](https://github.com/kleiton0x00/XSScope/wiki/Installation#where-to-get-the-url-domain) to find the new URL domain), or you can rerun ```./setup.sh```

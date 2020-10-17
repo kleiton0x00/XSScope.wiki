@@ -1,4 +1,4 @@
-# Installation
+# Installation (linux)  
 
 - Clone the github repository:  
 ```git clone https://github.com/kleiton0x00/XSScope.git```

@@ -18,8 +18,7 @@
 - Run xsscope.py by executing:  
 ```python3 xsscope.py```
 - Go to Reverse Shell
-- On the terminal, copy the generated Payload and use it as a XSS payload
-- If payload successfully triggers, a new session will open.
+- On the new tab, enter your command and press **Execute**   
 ### Command examples:
 ```alert(1)```  
 ```prompt('js code execution by xsscope')```  

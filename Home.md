@@ -11,9 +11,13 @@ XSScope is an advanced XSS payload generator platform for Client-Side attacks an
 
 #### Spying Features  
 - Camera Hijacking
-- Get every Entry form value that victim enters in the website
-- Get victim's cookies (if any)
+- Get victim's saved credentials from the vulnerable website
+- Gather information about victim (Browser, version, Operating System, User Agent, Cookie (if any), Java enabled, Online status, Language used, Cookie enabled)  
 - Keylogger  
+- Screenshot victim's browser  
+- Get victim's real-time location
+- Execute .NET Shellcode commands
+- Force download malicious file
 
 #### HTML code injection  
 - Generate Phishing Websites with 2 clicks using pregenerated HTML codes such as:
@@ -28,35 +32,29 @@ XSScope is an advanced XSS payload generator platform for Client-Side attacks an
 - Generate Website Defacion with 2 clicks using a HTML template
 - Import HTML file from external file
 - Add your own HTML code
- 
+
+#### C2 Like-Framework
+- Execute Javascript code into victim's browser once a shell is opened in your listener
+
 #### Funny modules:   
 - Change every link in the website
 - Change every image in the website
 - Clickjacker (redirect to another URI once user click somewhere on the website)
 
 ## Installation
-Download the Github repo into your local machine:  
-```https://github.com/kleiton0x00/XSScope.git```  
-Download all the required libraries:  
-```
-tk
-pyngrok
-zipfile
-pyperclip
-requests
-```
-Note: Zipfile library is not required if you are using Linux/MacOS.
+- Clone the Github repo into your local machine:  
+```git clone https://github.com/kleiton0x00/XSScope.git```  
+```cd XSScope```  
+**Note:** Zipfile library is not required if you are using Linux/MacOS. Ignore the error.  
+- Run **setup.sh** in your terminal:  
+```chmod +x setup.sh```  
+```./setup.sh```  
+**NOTE**: If **setup.sh** script asks for Ngrok Authtoken, you have to create an account [HERE](https://ngrok.com/) and grab the Authtoken.  
 
-**NOTE**: Before running script, make sure to put your [Ngrok Authtoken](https://ngrok.com/) into _/xsscope-master/ngrok_authtoken.txt_  
-First install [Ngrok](https://ngrok.com/) and get the AuthToken. Then execute this command to setup Ngrok:  
-```./ngrok authtoken paste_auth_token_here```  
-
-If you want to use Reverse Shell module, please paste the URL domain generated in terminal (example: server-4c98fe66.localhost.run) into ```/config/tcpserver_domain.txt```  
-
-You are good to go, now run the software by executing:  
+- You are good to go, now run the software by executing:  
 ```python3 xsscope.py```  
 
-For more detailed usage please refer the [Wiki](https://github.com/kleiton0x00/XSScope/wiki/Usages)
+For more detailed installation manual please refer the [Wiki](https://github.com/kleiton0x00/XSScope/wiki/Installation)
 
 ## FAQ
 Please refer the [Wiki](https://github.com/kleiton0x00/XSScope/wiki/FAQ) for more advanced tips.
@@ -69,11 +67,13 @@ For Demo go to [Wiki/Demo](https://github.com/kleiton0x00/XSScope/wiki/Demo)
 ##### XSScope Main Interface.  
 ![XSScope_in_action1](https://i.imgur.com/0o0Xrfs.png)  
 ##### Creating an Agent Module.  
-![XSScope_in_action2](https://i.imgur.com/ICTM3bo.png)  
+![XSScope_in_action2](https://i.imgur.com/dPaV2Gy.png)  
 ##### Generated XSS Payloads  
 ![XSScope_in_action3](https://i.imgur.com/c7DESrZ.png)  
-##### Generating Advanced Phishing HTML Website using XSS vulnerability
-![XSScope_in_action4](https://i.imgur.com/8CfVyFP.png)
+##### Generating Advanced Phishing Website using HTML Injection
+![XSScope_in_action4](https://i.imgur.com/8CfVyFP.png)  
+##### Performing RCE into victim's browser  
+![XSScope_RCE](https://i.imgur.com/Srd9euF.png)  
 
 ## Legal disclaimer:
 

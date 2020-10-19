@@ -44,3 +44,23 @@ Steps:
 8. Paste the payload into a Vulnerable Site and XSS payload is going to be triggered  
 
 **Note:** This is just a demo of the feature usage. You can use another C2 Framework and you can use different type of payload, as long as they are base64-encoded.
+
+### Usage 5 - Perform a DDoS attack
+1. Open XSScope and go to **HTTP Flood (DDoS)**
+2. Enter the URL you want to target  
+**Note:** When entering the URL, please look at the following rules:   
+#### Correct URL format:    
+```website.com/index.php```  
+```website.com/index.php?id=1``` (recommended)  
+```website.com/index.php?id=1&page=home``` (recommended)  
+```website.com/index.php?id=1&page=``` (recommended)  
+
+#### Incorrect URL format:  
+```website.com```  
+```http://website.com```  
+```https://website.com```  
+
+3. Check *Use HTTPS* if the website is using SSL/TSL certificate, otherwise don't check it.  
+4. Choose how many threads you want the botnet to use (0-100).  
+**Note:** The more threads you put, the more CPU power the victim uses and the higher the chances for the browser to freeze is.
+5. Once setup is done, click **Launch attack**

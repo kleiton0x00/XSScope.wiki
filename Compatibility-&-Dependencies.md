@@ -4,11 +4,17 @@ XSScope is fully compatible with python versions >= 3.x
 
 ## Operating Systems
 
-XSScope has been tested on Linux (Ubuntu), however no test was made on Windows so bugs and errors might be excepted. Feel free to report any bugs you encounter.
+XSScope has been tested on Linux (Ubuntu) and Windows. If you want to use the Windows version, please install XSScope from the official release: https://github.com/kleiton0x00/XSScope/releases/tag/2.2
 
-## Dependencies
+## Dependencies for Linux
 ```
-tk
+pyngrok
+pyperclip
+requests
+```
+
+## Dependencies for Windows
+```
 pyngrok
 zipfile
 pyperclip

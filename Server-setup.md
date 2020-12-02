@@ -2,8 +2,8 @@ XSScope gives you the option to choose the way you want to setup your server. Th
 
 ## Local Server
 By setting up a local server, the attacks will work only inside the LAN connection, which mean you can't perform attacks outside the Network. Setup process:  
-1. Get your local IP Address:
-If you are on Linux: ```ifconfig```
+1. Get your local IP Address:  
+If you are on Linux: ```ifconfig```  
 If you are on Windows: ```ipconf```
 
 In my case, the Local IP Address is: ```10.0.128.73```

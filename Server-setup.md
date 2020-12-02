@@ -17,6 +17,31 @@ In my case, the Local IP Address is: ```10.0.128.73```
 4. Open a new terminal and type the following command to setup a HTTP Server (**Note:** Make sure to leave the terminal opened.). The command syntax is both the same for Linux/Windows:  
 ```python3 -m http.server 1234```
 
-(**Note:** Make sure that the Port number is the same as the one you entered in the *Connection dialog**.)
+(**Note:** Make sure that the Port number is the same as the one you entered in the *Connection dialog*.)
+
+5. Great! Now you are ready to go.
+
+
+## Web Server
+
+If you want to you use your own server, you need to perform the following steps:
+
+1. Get the IP of your server (or your website domain)
+2. Upload the following files into your server (**Recommended on root directory**).
+- [auth_retriever.php](https://github.com/kleiton0x00/XSScope/blob/master/auth_retriever.php)
+- [cookie_grabber.php](https://github.com/kleiton0x00/XSScope/blob/master/cookie_grabber.php)
+- [geoloc.php](https://github.com/kleiton0x00/XSScope/blob/master/geoloc.php)
+- [retriever.php](https://github.com/kleiton0x00/XSScope/blob/master/retriever.php)
+- [saveshot.php](https://github.com/kleiton0x00/XSScope/blob/master/saveshot.php)
+- [webcam.php](https://github.com/kleiton0x00/XSScope/blob/master/webcam.php)
+
+3. Open xsscope.py  
+```python3 xsscope.py```
+
+4. Once the connect dialog pops up, click on **Manual Server Setup**. Then fill in the information required. If your server is a Website, the port will be **80** (http) or **443** (https). However other HTTP Ports are always a better option to use. Then click on **Connect** button.
+
+![manual_setup](https://i.imgur.com/3975o3H.png)
+
+(**Note:** Make sure that the Port number is the same as the one you entered in the *Connection dialog*.)
 
 5. Great! Now you are ready to go.

@@ -10,7 +10,7 @@ In my case, the Local IP Address is: ```10.0.128.73```
 
 2. Open xsscope.py  
 ```python3 xsscope.py```
-3. Once the connect dialog pops up, click on **Manual Server Setup**. Then fill in the information required. Make sure that the Port you entered isn't being used by another service. Then click on **Connect* button.
+3. Once the connect dialog pops up, click on **Manual Server Setup**. Then fill in the information required. Make sure that the Port you entered isn't being used by another service. Then click on **Connect** button.
 
 ![manual_setup](https://i.imgur.com/3975o3H.png)
 
